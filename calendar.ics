@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//caldav.icloud.com//CALDAVJ 2642B1319//EN
+PRODID:-//caldav.icloud.com//CALDAVJ 2646B1416//EN
 X-WR-CALNAME:Family 
 X-APPLE-CALENDAR-COLOR:#63da38
 BEGIN:VEVENT
@@ -245,8 +245,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1940 Sixth Ave NW, Calga
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Mardi McNaughton;CUTYPE=INDIVIDUAL;EMAIL=mardiedmunds@gmail.c
- om;PARTSTAT=ACCEPTED:/aMTEwNjI5NjUwNDExMDYyOU5tutTPH3oSE_ehhm7EHtcoutxKt
- wVjXslyZHcrmE4B/principal/
+ om;PARTSTAT=ACCEPTED:mailto:mardiedmunds@gmail.com
 ATTENDEE;CN=Mardi McNaughton;CUTYPE=INDIVIDUAL;EMAIL=mardiedmunds@gmail.c
  om;PARTSTAT=NEEDS-ACTION:mailto:mardiedmunds@gmail.com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
@@ -256,8 +255,7 @@ ATTENDEE;CN=lindaedmunds00@gmail.com;CUTYPE=INDIVIDUAL;EMAIL=lindaedmunds
 ATTENDEE;CN=rbedmunds@gmail.com;CUTYPE=INDIVIDUAL;EMAIL=rbedmunds@gmail.c
  om;PARTSTAT=ACCEPTED:mailto:rbedmunds@gmail.com
 ATTENDEE;CN=wendy.mcnaughton@shaw.ca;CUTYPE=INDIVIDUAL;EMAIL=wendy.mcnaug
- hton@shaw.ca;PARTSTAT=ACCEPTED:/aMTAwMjIyNTU1ODEwMDIyMnZM-LFJF2YMBrGP3-B
- 6ouGl_7-wccNnklo3HkRr0scH/principal/
+ hton@shaw.ca;PARTSTAT=ACCEPTED:mailto:wendy.mcnaughton@shaw.ca
 CREATED:20201225T041934Z
 DESCRIPTION:Mardi Mc is inviting you to a scheduled Zoom meeting.\n\n\n\n
  Join Zoom Meeting\n\nhttps://us04web.zoom.us/j/71149784702?pwd=NFlhMEwzV
@@ -269,8 +267,8 @@ DTSTART;TZID=America/Edmonton:20201225T063000
 LAST-MODIFIED:20230922T035552Z
 LOCATION:https://us04web.zoom.us/j/71149784702?pwd=NFlhMEwzVWFHckNoeU5RZW
  piUHEyQT09
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Mardi Mc's Zoom Meeting
 UID:01CDA4B1-4B0A-4B8A-B91A-8C534E6EBC58
@@ -2956,8 +2954,8 @@ DTSTAMP:20230922T040329Z
 DTSTART;TZID=America/Edmonton:20210914T153000
 LAST-MODIFIED:20230922T035553Z
 LOCATION:Bowness Park\n8900 48 Ave NW\, Calgary AB T3B 2B2\, Canada
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Uke jam session
 UID:14F41A0D-934F-49F1-80B7-0F6E3487985A
@@ -3102,8 +3100,7 @@ ATTENDEE;CN=Curtis Edmunds;CUTYPE=INDIVIDUAL;EMAIL=curtis.edmunds@gmail.c
 ATTENDEE;CN=Dad;CUTYPE=INDIVIDUAL;EMAIL=rbedmunds@gmail.com:mailto:rbedmu
  nds@gmail.com
 ATTENDEE;CN=Mum;CUTYPE=INDIVIDUAL;EMAIL=lindaedmunds00@gmail.com;PARTSTAT
- =ACCEPTED:/aMTA0NTkxMTE3MDEwNDU5MXfjau78-y1Qax0nPLEd82MUPKP2hwIOqosmmHLy
- jSv1/principal/
+ =ACCEPTED:mailto:lindaedmunds00@gmail.com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
  .com;PARTSTAT=ACCEPTED:mailto:ross.mcnaughton@gmail.com
 CREATED:20191205T214210Z
@@ -3111,8 +3108,8 @@ DTEND;TZID=America/Edmonton:20191230T080000
 DTSTAMP:20230922T040704Z
 DTSTART;TZID=America/Edmonton:20191230T064500
 LAST-MODIFIED:20230922T035552Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Volunteer @ Drop in Centre
 UID:163ADC5C-9AF1-43B1-9B7A-1B5CDE094B41
@@ -3465,8 +3462,8 @@ DTSTART;TZID=America/Edmonton:20220110T100000
 LAST-MODIFIED:20230922T035553Z
 LOCATION:Remington YMCA in Quarry Park\n108 Quarry Park Rd SE\, Calgary A
  B T2C 5R1\, Canada
-ORGANIZER;CN=Ross McNaughton:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY4M1pig
- telPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton:urn:uuid:194fc774-3fd4-8a84-af92-72ece39d59f
+ 8
 RRULE:FREQ=WEEKLY;UNTIL=20220315T055959Z
 SEQUENCE:2
 SUMMARY:Luca & Lil Gliders & Divers
@@ -4313,16 +4310,16 @@ BEGIN:VEVENT
 DTEND:20240907T121500
 DTSTART:20240907T114500
 LAST-MODIFIED:20240625T155838Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
 UID:20240625T155838Z-uidGen@prod-anet-110cw.an.active.tan
 DTSTAMP:20240625T155906Z
 ATTENDEE;CN=Mardi McNaughton;CUTYPE=INDIVIDUAL;EMAIL=mardimcnaughton@gmai
- l.com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT;SCHEDULE-STATUS=2.0:/aMTEwN
- jI5NjUwNDExMDYyOU5tutTPH3oSE_ehhm7EHtcoutxKtwVjXslyZHcrmE4B/principal/
+ l.com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT;SCHEDULE-STATUS=2.0:mailto:
+ mardimcnaughton@gmail.com
 ATTENDEE;CN=Mardi McNaughton;CUTYPE=INDIVIDUAL;EMAIL=mardimcnaughton@gmai
  l.com;PARTSTAT=ACCEPTED;SCHEDULE-STATUS=2.0:mailto:mardimcnaughton@gmail
  .com
@@ -4335,8 +4332,8 @@ ATTENDEE;CN=WILLA McNaughton;CUTYPE=UNKNOWN;ROLE=REQ-PARTICIPANT:mardimcn
 DTEND:20240914T121500
 DTSTART:20240914T114500
 LAST-MODIFIED:20240702T014717Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:1
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4347,8 +4344,8 @@ BEGIN:VEVENT
 DTEND:20240921T121500
 DTSTART:20240921T114500
 LAST-MODIFIED:20240625T155838Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4364,8 +4361,8 @@ BEGIN:VEVENT
 DTEND:20240928T121500
 DTSTART:20240928T114500
 LAST-MODIFIED:20240625T155838Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4381,8 +4378,8 @@ BEGIN:VEVENT
 DTEND:20241005T121500
 DTSTART:20241005T114500
 LAST-MODIFIED:20240625T155838Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4398,8 +4395,8 @@ BEGIN:VEVENT
 DTEND:20241019T121500
 DTSTART:20241019T114500
 LAST-MODIFIED:20240625T155838Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4415,8 +4412,8 @@ BEGIN:VEVENT
 DTEND:20241026T121500
 DTSTART:20241026T114500
 LAST-MODIFIED:20240625T155838Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4432,8 +4429,8 @@ BEGIN:VEVENT
 DTEND:20241102T121500
 DTSTART:20241102T114500
 LAST-MODIFIED:20240625T155838Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4449,8 +4446,8 @@ BEGIN:VEVENT
 DTEND:20241109T121500
 DTSTART:20241109T114500
 LAST-MODIFIED:20240625T155838Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4470,8 +4467,8 @@ ATTENDEE;CN=WILLA McNaughton;CUTYPE=UNKNOWN;ROLE=REQ-PARTICIPANT:mardimcn
 DTEND:20241116T121500
 DTSTART:20241116T114500
 LAST-MODIFIED:20240702T014713Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:1
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4480,13 +4477,12 @@ DTSTAMP:20240702T014719Z
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
- .com;PARTSTAT=ACCEPTED:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPn
- N4Q0-mL-RLnqkggHN/principal/
+ .com;PARTSTAT=ACCEPTED:mailto:ross.mcnaughton@gmail.com
 DTEND:20241123T103000
 DTSTART:20241123T100000
 LAST-MODIFIED:20241122T202954Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:2
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4505,26 +4501,25 @@ ATTENDEE;CN=WILLA McNaughton;CUTYPE=UNKNOWN;ROLE=REQ-PARTICIPANT:mardimcn
 DTEND:20241130T121500
 DTSTART:20241130T114500
 LAST-MODIFIED:20240702T014708Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:1
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
 UID:20240625T155849Z-uidGen@prod-anet-110cw.an.active.tan
 DTSTAMP:20240702T014712Z
 ATTENDEE;CN=Mardi McNaughton;CUTYPE=INDIVIDUAL;EMAIL=mardimcnaughton@gmai
- l.com;PARTSTAT=DECLINED;ROLE=REQ-PARTICIPANT;SCHEDULE-STATUS=2.0:/aMTEwN
- jI5NjUwNDExMDYyOU5tutTPH3oSE_ehhm7EHtcoutxKtwVjXslyZHcrmE4B/principal/
+ l.com;PARTSTAT=DECLINED;ROLE=REQ-PARTICIPANT;SCHEDULE-STATUS=2.0:mailto:
+ mardimcnaughton@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
- .com;PARTSTAT=ACCEPTED:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPn
- N4Q0-mL-RLnqkggHN/principal/
+ .com;PARTSTAT=ACCEPTED:mailto:ross.mcnaughton@gmail.com
 DTEND:20241207T103000
 DTSTART:20241207T100000
 LAST-MODIFIED:20241122T203113Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:2
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4532,24 +4527,22 @@ UID:20240625T155850Z-uidGen@prod-anet-110cw.an.active.tan
 URL;VALUE=URI:
 DTSTAMP:20241122T203113Z
 ATTENDEE;CN=Mardi McNaughton;CUTYPE=INDIVIDUAL;EMAIL=mardimcnaughton@gmai
- l.com;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;SCHEDULE-STATUS=1.2:/aM
- TEwNjI5NjUwNDExMDYyOU5tutTPH3oSE_ehhm7EHtcoutxKtwVjXslyZHcrmE4B/principa
- l/
+ l.com;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;SCHEDULE-STATUS=1.2:mai
+ lto:mardimcnaughton@gmail.com
 ATTENDEE;CN=WILLA McNaughton;CUTYPE=UNKNOWN;ROLE=REQ-PARTICIPANT;SCHEDULE
  -STATUS=1.1:mardimcnaughton@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Mardi McNaughton;CUTYPE=INDIVIDUAL;EMAIL=mardimcnaughton@gmai
- l.com;PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT:/aMTEwNjI5NjUwNDExMDYyO
- U5tutTPH3oSE_ehhm7EHtcoutxKtwVjXslyZHcrmE4B/principal/
+ l.com;PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT:mailto:mardimcnaughton@
+ gmail.com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
- .com;PARTSTAT=ACCEPTED:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPn
- N4Q0-mL-RLnqkggHN/principal/
+ .com;PARTSTAT=ACCEPTED:mailto:ross.mcnaughton@gmail.com
 DTEND:20241214T103000
 DTSTART:20241214T100000
 LAST-MODIFIED:20241122T203155Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:3
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4557,15 +4550,15 @@ UID:20240625T155851Z-uidGen@prod-anet-110cw.an.active.tan
 URL;VALUE=URI:
 DTSTAMP:20241122T203157Z
 ATTENDEE;CN=Mardi McNaughton;CUTYPE=INDIVIDUAL;EMAIL=mardimcnaughton@gmai
- l.com;PARTSTAT=DECLINED;ROLE=REQ-PARTICIPANT;SCHEDULE-STATUS=2.0:/aMTEwN
- jI5NjUwNDExMDYyOU5tutTPH3oSE_ehhm7EHtcoutxKtwVjXslyZHcrmE4B/principal/
+ l.com;PARTSTAT=DECLINED;ROLE=REQ-PARTICIPANT;SCHEDULE-STATUS=2.0:mailto:
+ mardimcnaughton@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 DTEND:20250111T121500
 DTSTART:20250111T114500
 LAST-MODIFIED:20240625T155838Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4585,8 +4578,8 @@ ATTENDEE;CN=WILLA McNaughton;CUTYPE=UNKNOWN;ROLE=REQ-PARTICIPANT:mardimcn
 DTEND:20250118T121500
 DTSTART:20250118T114500
 LAST-MODIFIED:20240630T225412Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:1
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4601,8 +4594,8 @@ ATTENDEE;CN=WILLA McNaughton;CUTYPE=UNKNOWN;ROLE=REQ-PARTICIPANT:mardimcn
 DTEND:20250125T121500
 DTSTART:20250125T114500
 LAST-MODIFIED:20240630T225405Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:1
 SUMMARY:Preschool 1 Fall Sessional #8710
 TZID:America/Denver
@@ -4690,8 +4683,8 @@ DTSTART;TZID=America/Edmonton:20201229T191500
 LAST-MODIFIED:20230922T035552Z
 LOCATION:https://us04web.zoom.us/j/76143115353?pwd=ZWI3OFc5eHowdFlYL3RvcE
  hwdlNSQT09
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Mardi Mc's Zoom Meeting
 UID:2127BBD9-C574-4BC5-B202-021E97275A72
@@ -6355,8 +6348,8 @@ DTEND;TZID=America/Edmonton:20220911T203000
 DTSTAMP:20230922T040320Z
 DTSTART;TZID=America/Edmonton:20220911T193000
 LAST-MODIFIED:20230922T035552Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Mardi/AJ catch up ❤️
 UID:2BF855E2-D15B-44CC-9991-A4743211CBBC
@@ -6601,16 +6594,15 @@ BEGIN:VEVENT
 ATTENDEE;CN=Mum;CUTYPE=INDIVIDUAL;EMAIL=lindaedmunds00@gmail.com:mailto:l
  indaedmunds00@gmail.com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
- .com;PARTSTAT=ACCEPTED:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPn
- N4Q0-mL-RLnqkggHN/principal/
+ .com;PARTSTAT=ACCEPTED:mailto:ross.mcnaughton@gmail.com
 CREATED:20210914T202356Z
 DTEND;TZID=America/Edmonton:20210930T180000
 DTSTAMP:20230922T040649Z
 DTSTART;TZID=America/Edmonton:20210930T130000
 LAST-MODIFIED:20230922T035552Z
 LOCATION:2225 2 AV NW\, Calgary AB T2N 0H1\, Canada 
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Dobie over for afternoon/dinner
 UID:2DCB81F3-663D-4D34-BED2-D1078F5239F7
@@ -6852,8 +6844,7 @@ URL;VALUE=URI:
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Carolyn Edmunds;CUTYPE=INDIVIDUAL;EMAIL=carolyn.edmunds@gmail
- .com;PARTSTAT=ACCEPTED:/aMTM4MzU5OTUyMTEzODM1OWIWlpg8AA9YS6BCdR50kMvocE2
- 56LjRy_zO6LUGTxqL/principal/
+ .com;PARTSTAT=ACCEPTED:mailto:carolyn.edmunds@gmail.com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
  .com;PARTSTAT=ACCEPTED:mailto:ross.mcnaughton@gmail.com
 CREATED:20200204T023055Z
@@ -6861,8 +6852,8 @@ DTEND;VALUE=DATE:20200323
 DTSTAMP:20230922T040246Z
 DTSTART;VALUE=DATE:20200312
 LAST-MODIFIED:20230922T035552Z
-ORGANIZER;CN=Ross McNaughton:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY4M1pig
- telPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton:urn:uuid:194fc774-3fd4-8a84-af92-72ece39d59f
+ 8
 SEQUENCE:0
 SUMMARY:Maui
 UID:2F3D7279-7F73-4067-AE7D-790007B72477
@@ -11603,14 +11594,13 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-MAPKIT-HANDLE=CAESnQII2TIaE
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;PARTSTAT=ACCEPTED;EMAIL=ros
- s.mcnaughton@gmail.com;ROLE=CHAIR:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY
- 4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ s.mcnaughton@gmail.com;ROLE=CHAIR:mailto:ross.mcnaughton@gmail.com
 CREATED:20250826T150401Z
 DTEND;VALUE=DATE:20250920
 DTSTART;VALUE=DATE:20250919
 LAST-MODIFIED:20250826T150439Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:1
 SUMMARY:Kids sleepover @ Carolyn’s
 UID:5822E81A-F468-4D38-AA93-95A0111DC4FA
@@ -11620,8 +11610,7 @@ X-APPLE-CREATOR-TEAM-IDENTITY:0000000000
 DTSTAMP:20250826T150440Z
 ATTENDEE;CN=carolyn.edmunds@gmail.com;CUTYPE=INDIVIDUAL;EMAIL=carolyn.edm
  unds@gmail.com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT;SCHEDULE-STATUS=2.
- 0:/aMTM4MzU5OTUyMTEzODM1OWIWlpg8AA9YS6BCdR50kMvocE256LjRy_zO6LUGTxqL/pri
- ncipal/
+ 0:mailto:carolyn.edmunds@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 CREATED:20250423T163558Z
@@ -13341,14 +13330,11 @@ URL;VALUE=URI:
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Carolyn Edmunds;CUTYPE=INDIVIDUAL;EMAIL=carolyn.edmunds@gmail
- .com;PARTSTAT=ACCEPTED:/aMTM4MzU5OTUyMTEzODM1OWIWlpg8AA9YS6BCdR50kMvocE2
- 56LjRy_zO6LUGTxqL/principal/
+ .com;PARTSTAT=ACCEPTED:mailto:carolyn.edmunds@gmail.com
 ATTENDEE;CN=Mardi Jane EDMUNDS;CUTYPE=INDIVIDUAL;EMAIL=mardiedmunds@gmail
- .com;PARTSTAT=ACCEPTED:/aMTEwNjI5NjUwNDExMDYyOU5tutTPH3oSE_ehhm7EHtcoutx
- KtwVjXslyZHcrmE4B/principal/
+ .com;PARTSTAT=ACCEPTED:mailto:mardiedmunds@gmail.com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
- .com;PARTSTAT=ACCEPTED:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPn
- N4Q0-mL-RLnqkggHN/principal/
+ .com;PARTSTAT=ACCEPTED:mailto:ross.mcnaughton@gmail.com
 ATTENDEE;CN=Stephanie Kittleson;CUTYPE=INDIVIDUAL;EMAIL=steph_kittleson@y
  ahoo.ca:mailto:steph_kittleson@yahoo.ca
 CREATED:20190513T235746Z
@@ -13358,8 +13344,8 @@ DTSTART;TZID=America/Edmonton:20190615T140000
 LAST-MODIFIED:20230922T035552Z
 LOCATION:Yoga Santosha Kensington\n823 14 St NW\, Calgary AB T2N 2A4\, Ca
  nada
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Yoga w Tara
 UID:63342001-5207-4D51-B1DB-56950CE54E36
@@ -15535,18 +15521,17 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1530 Northmount Dr NW, C
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Carolyn Edmunds;CUTYPE=INDIVIDUAL;EMAIL=carolyn.edmunds@gmail
- .com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:/aMTM4MzU5OTUyMTEzODM1OWIWlp
- g8AA9YS6BCdR50kMvocE256LjRy_zO6LUGTxqL/principal/
+ .com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:mailto:carolyn.edmunds@gmail
+ .com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
- .com;PARTSTAT=ACCEPTED;ROLE=CHAIR:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY
- 4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ .com;PARTSTAT=ACCEPTED;ROLE=CHAIR:mailto:ross.mcnaughton@gmail.com
 CREATED:20230601T142212Z
 DTEND;TZID=America/Edmonton:20230617T120000
 DTSTAMP:20230922T040656Z
 DTSTART;TZID=America/Edmonton:20230617T080000
 LAST-MODIFIED:20230922T035552Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Carolyn & crew come over
 UID:76D7E4DC-3893-4263-A68F-0B274BA14EC1
@@ -16424,8 +16409,7 @@ BEGIN:VEVENT
 ATTENDEE;CN=Carolyn Edmunds;CUTYPE=INDIVIDUAL;EMAIL=carolyn.edmunds@gmail
  .com:mailto:carolyn.edmunds@gmail.com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
- .com;PARTSTAT=ACCEPTED;ROLE=CHAIR:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY
- 4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ .com;PARTSTAT=ACCEPTED;ROLE=CHAIR:mailto:ross.mcnaughton@gmail.com
 CREATED:20230407T040656Z
 DTEND;TZID=America/Edmonton:20230422T203000
 DTSTAMP:20230922T040534Z
@@ -16433,8 +16417,8 @@ DTSTART;TZID=America/Edmonton:20230422T190000
 LAST-MODIFIED:20230922T035552Z
 LOCATION:Wildflower Yoga Collective\n185-4039 Brentwood Rd NW\, Calgary A
  B T2L 1L1\, Canada
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:2
 SUMMARY:Sound & Flow Yoga
 UID:7E236463-8BCF-4D1D-889A-DCD1AAA2EA27
@@ -16842,8 +16826,7 @@ URL;VALUE=URI:
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
- .com;PARTSTAT=ACCEPTED:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPn
- N4Q0-mL-RLnqkggHN/principal/
+ .com;PARTSTAT=ACCEPTED:mailto:ross.mcnaughton@gmail.com
 ATTENDEE;CN=Terry Quintal;CUTYPE=INDIVIDUAL;X-APPLE-TELEPHONE=+1587999110
  2:tel:+15879991102
 CREATED:20230109T012414Z
@@ -16851,8 +16834,8 @@ DTEND;TZID=America/Edmonton:20230114T100000
 DTSTAMP:20230922T040541Z
 DTSTART;TZID=America/Edmonton:20230114T080000
 LAST-MODIFIED:20230922T035552Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Walk to Kensington 
 UID:805CFD45-1CB1-4C61-9ED8-C24F8DADED64
@@ -20178,8 +20161,8 @@ EXDATE;TZID=America/Edmonton:20220209T103000
 LAST-MODIFIED:20230922T035552Z
 LOCATION:Remington YMCA in Quarry Park\n108 Quarry Park Rd SE\, Calgary A
  B T2C 5R1\, Canada
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 RRULE:FREQ=WEEKLY;UNTIL=20220321T055959Z
 SEQUENCE:2
 SUMMARY:Gym
@@ -20521,18 +20504,16 @@ X-APPLE-CREATOR-TEAM-IDENTITY:0000000000
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Carolyn Edmunds;CUTYPE=INDIVIDUAL;EMAIL=carolyn.edmunds@gmail
- .com;PARTSTAT=DECLINED:/aMTM4MzU5OTUyMTEzODM1OWIWlpg8AA9YS6BCdR50kMvocE2
- 56LjRy_zO6LUGTxqL/principal/
+ .com;PARTSTAT=DECLINED:mailto:carolyn.edmunds@gmail.com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
- .com;PARTSTAT=ACCEPTED;ROLE=CHAIR:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY
- 4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ .com;PARTSTAT=ACCEPTED;ROLE=CHAIR:mailto:ross.mcnaughton@gmail.com
 CREATED:20221007T163052Z
 DTEND;TZID=America/Edmonton:20221203T220000
 DTSTAMP:20230922T040321Z
 DTSTART;TZID=America/Edmonton:20221203T170000
 LAST-MODIFIED:20230922T035552Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:1
 SUMMARY:Carolyn Babysit Luca & Willa 
 UID:9C824BE3-E10D-4691-AC07-62B5CC9755C8
@@ -21284,8 +21265,8 @@ DTSTAMP:20230922T040437Z
 DTSTART;TZID=America/Edmonton:20190907T160000
 LAST-MODIFIED:20230922T035552Z
 LOCATION:2225 2 Ave NW\nCalgary\, AB\, Canada
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Mum & Dad anniversary party
 UID:A1F8B0F1-7DE0-44B5-87DF-E0F3B3FD9B52
@@ -22592,8 +22573,8 @@ DTEND;TZID=America/Edmonton:20220721T130000
 DTSTAMP:20230922T040524Z
 DTSTART;TZID=America/Edmonton:20220721T120000
 LAST-MODIFIED:20230922T035552Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Lunch w Amy
 UID:A9CFAFB8-3FF1-4594-B228-6623F8E56413
@@ -23320,9 +23301,9 @@ END:VEVENT
 BEGIN:VEVENT
 CREATED:20261005T025859Z
 DTEND;TZID=America/Edmonton:20261007T193000
-DTSTAMP:20261203T000405Z
+DTSTAMP:20261209T162502Z
 DTSTART;TZID=America/Edmonton:20261007T183000
-LAST-MODIFIED:20261203T000403Z
+LAST-MODIFIED:20261209T162501Z
 LOCATION:Shouldice Arena\n1515 Home Rd NW\, Calgary AB T3B 5K9\, Canada
 RRULE:FREQ=WEEKLY;UNTIL=20270311T003000Z
 SEQUENCE:0
@@ -25634,8 +25615,8 @@ DTSTART;TZID=America/Edmonton:20220107T083000
 LAST-MODIFIED:20230922T035552Z
 LOCATION:Shane Homes YMCA at Rocky Ridge\n11300 Rocky Ridge Rd NW\, Calga
  ry AB T3G 5H3\, Canada
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 RRULE:FREQ=WEEKLY;UNTIL=20220321T055959Z
 SEQUENCE:1
 SUMMARY:Gym
@@ -28852,15 +28833,14 @@ X-APPLE-CREATOR-TEAM-IDENTITY:Q6L2SF6YDW
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;PARTSTAT=ACCEPTED;EMAIL=ros
- s.mcnaughton@gmail.com;ROLE=CHAIR:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY
- 4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ s.mcnaughton@gmail.com;ROLE=CHAIR:mailto:ross.mcnaughton@gmail.com
 CREATED:20240303T150305Z
 DTEND;TZID=America/Edmonton:20240330T023000
 DTSTART;TZID=America/Edmonton:20240330T013000
 LAST-MODIFIED:20240303T150305Z
 LOCATION:Calgary Tower\n101 9 Ave SW\, Calgary AB T2P 1J9\, Canada
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Lunch
 UID:DB261AA8-7CF1-4F5D-86A0-1E5A969BFF07
@@ -28877,8 +28857,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-MAPKIT-HANDLE=CAEStwIIrk0Qg
  SW, Calgary AB T2P 1J9, Canada":geo:51.044272,-114.063244
 DTSTAMP:20240303T150306Z
 ATTENDEE;CN=Carolyn Edmunds;CUTYPE=INDIVIDUAL;EMAIL=carolyn.edmunds@gmail
- .com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT;SCHEDULE-STATUS=2.0:/aMTM4Mz
- U5OTUyMTEzODM1OWIWlpg8AA9YS6BCdR50kMvocE256LjRy_zO6LUGTxqL/principal/
+ .com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT;SCHEDULE-STATUS=2.0:mailto:c
+ arolyn.edmunds@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 CREATED:20250328T155946Z
@@ -29156,18 +29136,16 @@ X-APPLE-CREATOR-TEAM-IDENTITY:0000000000
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Carolyn Edmunds;CUTYPE=INDIVIDUAL;EMAIL=carolyn.edmunds@gmail
- .com;PARTSTAT=ACCEPTED:/aMTM4MzU5OTUyMTEzODM1OWIWlpg8AA9YS6BCdR50kMvocE2
- 56LjRy_zO6LUGTxqL/principal/
+ .com;PARTSTAT=ACCEPTED:mailto:carolyn.edmunds@gmail.com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
- .com;PARTSTAT=ACCEPTED:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPn
- N4Q0-mL-RLnqkggHN/principal/
+ .com;PARTSTAT=ACCEPTED:mailto:ross.mcnaughton@gmail.com
 CREATED:20221108T235926Z
 DTEND;TZID=America/Edmonton:20221125T220000
 DTSTAMP:20230922T040452Z
 DTSTART;TZID=America/Edmonton:20221125T170000
 LAST-MODIFIED:20230922T035552Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Carolyn Babysit Luca & Willa 
 UID:DE36BEAB-CE99-4637-9DDA-730A9668C942
@@ -29605,18 +29583,17 @@ URL;VALUE=URI:
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Carolyn Edmunds;CUTYPE=INDIVIDUAL;EMAIL=carolyn.edmunds@gmail
- .com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:/aMTM4MzU5OTUyMTEzODM1OWIWlp
- g8AA9YS6BCdR50kMvocE256LjRy_zO6LUGTxqL/principal/
+ .com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:mailto:carolyn.edmunds@gmail
+ .com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
- .com;PARTSTAT=ACCEPTED;ROLE=CHAIR:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY
- 4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ .com;PARTSTAT=ACCEPTED;ROLE=CHAIR:mailto:ross.mcnaughton@gmail.com
 CREATED:20240112T204422Z
 DTEND;TZID=America/Edmonton:20240121T100000
 DTSTART;TZID=America/Edmonton:20240120T170000
 LAST-MODIFIED:20240118T002641Z
 LOCATION:2941 Toronto Cres NW\nCalgary\, AB\, Canada
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:3
 SUMMARY:Sleepover w the gang 
 UID:E0D4AB04-D252-433C-9EE7-7B07B9CDA475
@@ -29704,11 +29681,9 @@ URL;VALUE=URI:
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Carolyn Edmunds;CUTYPE=INDIVIDUAL;EMAIL=carolyn.edmunds@gmail
- .com;PARTSTAT=ACCEPTED:/aMTM4MzU5OTUyMTEzODM1OWIWlpg8AA9YS6BCdR50kMvocE2
- 56LjRy_zO6LUGTxqL/principal/
+ .com;PARTSTAT=ACCEPTED:mailto:carolyn.edmunds@gmail.com
 ATTENDEE;CN=Mardi Jane EDMUNDS;CUTYPE=INDIVIDUAL;EMAIL=mardiedmunds@gmail
- .com:/aMTEwNjI5NjUwNDExMDYyOU5tutTPH3oSE_ehhm7EHtcoutxKtwVjXslyZHcrmE4B/
- principal/
+ .com:mailto:mardiedmunds@gmail.com
 ATTENDEE;CN=Mardi Jane EDMUNDS;CUTYPE=INDIVIDUAL;EMAIL=mardiedmunds@gmail
  .com;PARTSTAT=NEEDS-ACTION:mailto:mardiedmunds@gmail.com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
@@ -29722,8 +29697,8 @@ DTSTART;TZID=America/Edmonton:20190801T183000
 LAST-MODIFIED:20230922T035553Z
 LOCATION:Yoga Santosha Kensington\n823 14 St NW\, Calgary AB T2N 2A4\, Ca
  nada
-ORGANIZER;CN=Ross McNaughton:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY4M1pig
- telPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton:urn:uuid:194fc774-3fd4-8a84-af92-72ece39d59f
+ 8
 SEQUENCE:0
 SUMMARY:Yoga w Tara
 UID:E16CFB8F-A4D5-4014-8A46-718EF5C9F1D6
@@ -29882,8 +29857,8 @@ DTSTART;TZID=America/Edmonton:20220103T130000
 LAST-MODIFIED:20230922T035553Z
 LOCATION:Shane Homes YMCA at Rocky Ridge\n11300 Rocky Ridge Rd NW\, Calga
  ry AB T3G 5H3\, Canada
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 RRULE:FREQ=WEEKLY;UNTIL=20220321T055959Z
 SEQUENCE:1
 SUMMARY:Gym
@@ -29903,14 +29878,13 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11300 Rocky Ridge Rd NW,
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;PARTSTAT=ACCEPTED;EMAIL=ros
- s.mcnaughton@gmail.com;ROLE=CHAIR:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY
- 4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ s.mcnaughton@gmail.com;ROLE=CHAIR:mailto:ross.mcnaughton@gmail.com
 CREATED:20250403T142138Z
 DTEND;TZID=America/Edmonton:20250824T150000
 DTSTART;TZID=America/Edmonton:20250824T110000
 LAST-MODIFIED:20250403T142138Z
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Mardi & Kenz Mudgirl 5km race
 UID:E29DB8AC-5587-46EE-ABED-1FD8D2A73DB3
@@ -29920,8 +29894,7 @@ X-APPLE-CREATOR-TEAM-IDENTITY:0000000000
 DTSTAMP:20250403T142139Z
 ATTENDEE;CN=carolyn.edmunds@gmail.com;CUTYPE=INDIVIDUAL;EMAIL=carolyn.edm
  unds@gmail.com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT;SCHEDULE-STATUS=2.
- 0:/aMTM4MzU5OTUyMTEzODM1OWIWlpg8AA9YS6BCdR50kMvocE256LjRy_zO6LUGTxqL/pri
- ncipal/
+ 0:mailto:carolyn.edmunds@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 CREATED:20220529T034245Z
@@ -31684,8 +31657,8 @@ DTSTAMP:20230922T040704Z
 DTSTART;TZID=America/Edmonton:20211211T090000
 LAST-MODIFIED:20230922T035552Z
 LOCATION:16 Hooke Rd SW\nCalgary\, AB\, Canada
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:0
 SUMMARY:Kids photo shoot
 UID:F0CBC7F2-6CD6-4B88-A96A-0E99CB9856A5
@@ -32782,17 +32755,15 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-APPLE-MAPKIT-HANDLE=CAESmAII2TIaE
 END:VEVENT
 BEGIN:VEVENT
 ATTENDEE;CN=Carolyn Edmunds;CUTYPE=INDIVIDUAL;EMAIL=carolyn.edmunds@gmail
- .com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:/aMTM4MzU5OTUyMTEzODM1OWIWlp
- g8AA9YS6BCdR50kMvocE256LjRy_zO6LUGTxqL/principal/
+ .com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:mailto:carolyn.edmunds@gmail
+ .com
 ATTENDEE;CN=Eramsvig@gmail.com;CUTYPE=INDIVIDUAL;EMAIL=Eramsvig@gmail.com
- ;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:/aMTA3NDc2MTA0MDEwNzQ3NgWhqdIBsd
- yT4ca10yI99IEiBsYIx0Wq9m_E1t7TeRcv/principal/
+ ;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:mailto:Eramsvig@gmail.com
 ATTENDEE;CN=Kimpuravida83@gmail.com;CUTYPE=INDIVIDUAL;EMAIL=Kimpuravida83
- @gmail.com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:/aMjk2NDQwNTQxMjk2NDQw
- NfXC4iPPyzLuSIwPgiTCvtriTlIhNab_B4MnPRYZy9QL/principal/
+ @gmail.com;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:mailto:Kimpuravida83@g
+ mail.com
 ATTENDEE;CN=Ross McNaughton;CUTYPE=INDIVIDUAL;EMAIL=ross.mcnaughton@gmail
- .com;PARTSTAT=ACCEPTED;ROLE=CHAIR:/aMTAwMzMzOTgxMTAwMzMzOe1dh6dKuG7-HuZY
- 4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ .com;PARTSTAT=ACCEPTED;ROLE=CHAIR:mailto:ross.mcnaughton@gmail.com
 ATTENDEE;CN=Steph_kittleson@yahoo.ca;CUTYPE=INDIVIDUAL;EMAIL=Steph_kittle
  son@yahoo.ca:mailto:Steph_kittleson@yahoo.ca
 ATTENDEE;CN=kelly_galloway@tcenergy.com;CUTYPE=INDIVIDUAL;EMAIL=kelly_gal
@@ -32804,8 +32775,8 @@ DTSTAMP:20230922T040515Z
 DTSTART;TZID=America/Edmonton:20230728T180000
 LAST-MODIFIED:20230922T035552Z
 LOCATION:2941 Toronto Cres NW\nCalgary\, AB\, Canada
-ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:/aMTAwMzMzOT
- gxMTAwMzMzOe1dh6dKuG7-HuZY4M1pigtelPnN4Q0-mL-RLnqkggHN/principal/
+ORGANIZER;CN=Ross McNaughton;EMAIL=ross.mcnaughton@gmail.com:mailto:ross.
+ mcnaughton@gmail.com
 SEQUENCE:9
 SUMMARY:Carolyn’s 40th
 UID:F97C9778-C200-4A82-BDC0-990C2A04C1D6
